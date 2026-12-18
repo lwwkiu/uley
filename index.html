@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Улей под защитой</title>
+<meta name="claude:search" content="Мобильное обучающее приложение об информационной безопасности на примере пчелиного улья. В нём семь коротких уроков в виде сот, игра «Страж улья» с выбором впустить или прогнать гостя, проверка надёжности пароля и тест из восьми вопросов. Мультяшный интерфейс в приглушённых медовых и шалфейных тонах.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22512%22 height=%22512%22 viewBox=%220 0 512 512%22%3E%3CclipPath id=%22r%22%3E%3Crect width=%22512%22 height=%22512%22 rx=%22112%22/%3E%3C/clipPath%3E%3Cg clip-path=%22url(%23r)%22%3E%3Crect width=%22512%22 height=%22512%22 fill=%22%238ed4f5%22/%3E%3Cpath d=%22M0 400 Q130 350 256 385 T512 372 V512 H0Z%22 fill=%22%237ed68a%22 stroke=%22%233a2d3b%22 stroke-width=%2212%22/%3E%3C/g%3E%3Cg stroke=%22%233a2d3b%22 stroke-width=%2214%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cellipse cx=%22118%22 cy=%22232%22 rx=%2278%22 ry=%2248%22 fill=%22%23fffdf0%22 transform=%22rotate(-28 118 232)%22/%3E%3Cellipse cx=%22394%22 cy=%22232%22 rx=%2278%22 ry=%2248%22 fill=%22%23fffdf0%22 transform=%22rotate(28 394 232)%22/%3E%3Cpath d=%22M186 226 V170 a70 70 0 0 1 140 0 V226%22 fill=%22none%22 stroke-width=%2230%22/%3E%3Cpath d=%22M214 92 q-14 -34 -44 -30 M298 92 q14 -34 44 -30%22 fill=%22none%22 stroke-width=%2211%22/%3E%3Ccircle cx=%22166%22 cy=%2260%22 r=%2210%22 fill=%22%233a2d3b%22/%3E%3Ccircle cx=%22346%22 cy=%2260%22 r=%2210%22 fill=%22%233a2d3b%22/%3E%3Crect x=%22136%22 y=%22216%22 width=%22240%22 height=%22212%22 rx=%2252%22 fill=%22%23ffc83d%22/%3E%3C/g%3E%3CclipPath id=%22b%22%3E%3Crect x=%22143%22 y=%22223%22 width=%22226%22 height=%22198%22 rx=%2245%22/%3E%3C/clipPath%3E%3Cg clip-path=%22url(%23b)%22 fill=%22%233a2d3b%22%3E%3Crect x=%22136%22 y=%22336%22 width=%22240%22 height=%2230%22/%3E%3Crect x=%22136%22 y=%22388%22 width=%22240%22 height=%2240%22/%3E%3C/g%3E%3Ccircle cx=%22214%22 cy=%22272%22 r=%2213%22 fill=%22%233a2d3b%22/%3E%3Ccircle cx=%22298%22 cy=%22272%22 r=%2213%22 fill=%22%233a2d3b%22/%3E%3Ccircle cx=%22184%22 cy=%22298%22 r=%2213%22 fill=%22%23ff8e7c%22/%3E%3Ccircle cx=%22328%22 cy=%22298%22 r=%2213%22 fill=%22%23ff8e7c%22/%3E%3Cpath d=%22M236 296 q20 18 40 0%22 fill=%22none%22 stroke=%22%233a2d3b%22 stroke-width=%2211%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Улей">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#d3efc6">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{ /* один мир: шалфейный луг, медовые соты, толстый контур как у наклейки; колонка шириной с телефон */
+  --bg:#d3efc6; --card:#fffdf0; --ink:#3a2d3b; --soft:#6a5c69;
+  --honey:#ffc83d; --honey-deep:#e08f00; --sage:#7ed68a; --rose:#ff8e7c; --sky:#8ed4f5;
+  --display:"Balsamiq Sans","Comic Sans MS",system-ui,sans-serif; --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0 auto;max-width:440px;padding:16px 16px 104px;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:30px}h2{font-size:24px}h3{font-size:18px}
+p{margin:0}
+.view{display:none;flex-direction:column;gap:16px}.view.on{display:flex}
+.card{background:var(--card);border:2.5px solid var(--ink);border-radius:22px;padding:16px;box-shadow:0 4px 0 var(--ink);display:flex;flex-direction:column;gap:10px}
+.btn{font:700 17px var(--display);color:var(--ink);background:var(--honey);border:2.5px solid var(--ink);border-radius:16px;padding:12px 16px;box-shadow:0 4px 0 var(--ink);cursor:pointer;min-height:48px}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.btn.sage{background:var(--sage)}.btn.rose{background:var(--rose)}.btn.plain{background:var(--card)}
+:focus-visible{outline:3px dashed var(--honey-deep);outline-offset:3px}
+.tag{align-self:flex-start;font:700 13px var(--display);background:var(--sky);border:2px solid var(--ink);border-radius:999px;padding:2px 10px}
+.muted{color:var(--soft);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ГЛАВНАЯ -->
+<style>
+.hero{background:var(--sky);padding:0;overflow:hidden}
+.hero svg{display:block;width:100%;height:auto}
+.hero .txt{padding:4px 16px 16px;display:flex;flex-direction:column;gap:6px}
+.bee{animation:bob 3s ease-in-out infinite}.bee.b2{animation-delay:-1.4s}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.meter{height:26px;border:2.5px solid var(--ink);border-radius:999px;background:#fff8;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--honey);border-right:2.5px solid var(--ink);transition:width .6s}
+.rules{display:flex;flex-direction:column;gap:10px}
+.rule{display:flex;gap:12px;align-items:flex-start}
+.rule b{font-family:var(--display)}
+.dot{flex:none;width:38px;height:38px;border:2.5px solid var(--ink);border-radius:12px;display:grid;place-items:center;font:700 18px var(--display)}
+</style>
+<section class="view on" id="v-hive">
+  <div class="card hero">
+    <svg viewBox="0 0 360 210" role="img" aria-label="Мультяшный улей на лугу и две пчелы">
+      <rect width="360" height="210" fill="#8ed4f5"/>
+      <ellipse cx="70" cy="50" rx="38" ry="14" fill="#fffdf0" opacity=".8"/><ellipse cx="290" cy="34" rx="30" ry="11" fill="#fffdf0" opacity=".8"/>
+      <path d="M0 170 Q90 140 180 165 T360 158 V210 H0Z" fill="#7ed68a" stroke="#3a2d3b" stroke-width="3"/>
+      <g stroke="#3a2d3b" stroke-width="3" fill="#ffc83d">
+        <rect x="150" y="48" width="60" height="26" rx="13"/><rect x="134" y="70" width="92" height="28" rx="14"/>
+        <rect x="122" y="94" width="116" height="30" rx="15"/><rect x="114" y="120" width="132" height="30" rx="15"/>
+        <rect x="120" y="146" width="120" height="26" rx="13"/>
+      </g>
+      <path d="M166 172 v-18 a14 14 0 0 1 28 0 v18Z" fill="#3a2d3b"/>
+      <g class="bee" stroke="#3a2d3b" stroke-width="2.5">
+        <ellipse cx="70" cy="96" rx="12" ry="8" fill="#fffdf0" transform="rotate(-25 70 96)"/><ellipse cx="84" cy="94" rx="12" ry="8" fill="#fffdf0" transform="rotate(20 84 94)"/>
+        <ellipse cx="78" cy="112" rx="22" ry="15" fill="#ffc83d"/><path d="M72 98 v28 M84 98 v28" stroke-width="5"/>
+        <circle cx="95" cy="108" r="2" fill="#3a2d3b"/><path d="M92 116 q4 3 7 0" fill="none"/>
+      </g>
+      <g class="bee b2" stroke="#3a2d3b" stroke-width="2.5">
+        <ellipse cx="282" cy="84" rx="10" ry="7" fill="#fffdf0" transform="rotate(-20 282 84)"/><ellipse cx="294" cy="83" rx="10" ry="7" fill="#fffdf0" transform="rotate(25 294 83)"/>
+        <ellipse cx="288" cy="98" rx="18" ry="12" fill="#ffc83d"/><path d="M284 87 v22 M294 87 v22" stroke-width="4"/>
+        <circle cx="275" cy="95" r="1.8" fill="#3a2d3b"/><path d="M272 101 q3 3 6 0" fill="none"/>
+      </g>
+      <g stroke="#3a2d3b" stroke-width="2.5"><path d="M40 190 v-22 M320 192 v-24" fill="none"/><circle cx="40" cy="164" r="8" fill="#ff8e7c"/><circle cx="320" cy="164" r="8" fill="#fffdf0"/><circle cx="40" cy="164" r="2.5" fill="#ffc83d"/><circle cx="320" cy="164" r="2.5" fill="#ffc83d"/></g>
+    </svg>
+    <div class="txt">
+      <h1>Улей под защитой</h1>
+      <p>Пчёлы миллионы лет берегут свой дом от воров и болезней. Их приёмы почти дословно совпадают с правилами информационной безопасности.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Собрано мёда: <span id="pct">0</span>%</h3>
+    <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+    <p class="muted" id="pctHint">Читайте уроки, играйте за стража и пройдите тест, чтобы наполнить улей.</p>
+    <button class="btn" data-go="lessons">Начать с уроков</button>
+  </div>
+
+  <div class="card">
+    <h3>Три закона улья</h3>
+    <p class="muted">В учебниках их называют триадой: конфиденциальность, целостность, доступность.</p>
+    <div class="rules">
+      <div class="rule"><span class="dot" style="background:var(--sage)">1</span><p><b>Только свои.</b> Мёд видят лишь те, кому положено. Это конфиденциальность: чужие не читают ваши данные.</p></div>
+      <div class="rule"><span class="dot" style="background:var(--honey)">2</span><p><b>Без искажений.</b> Танец разведчицы приводит точно к цветам. Это целостность: данные никто не подменил по дороге.</p></div>
+      <div class="rule"><span class="dot" style="background:var(--rose)">3</span><p><b>Всегда под лапкой.</b> Запасы доступны даже зимой. Это доступность: нужная информация открывается, когда она нужна.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- УРОКИ -->
+<style>
+.comb{display:flex;flex-direction:column;align-items:center;filter:drop-shadow(0 4px 0 var(--ink))}
+.row{display:flex;gap:6px}.row+.row{margin-top:-22px}
+.hex{width:98px;height:112px;border:0;padding:0;background:var(--ink);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);cursor:pointer;display:grid;place-items:center}
+.hex span{width:91px;height:104px;clip-path:inherit;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:700 13px var(--display);color:var(--ink)}
+.hex svg{width:34px;height:34px}
+.hex.read span{background:var(--honey)}
+.hex.cur span{background:var(--sage)}
+.hex:focus-visible{outline:none;background:var(--honey-deep)}
+.pair{border:2px dashed var(--soft);border-radius:14px;padding:10px 12px}
+.pair b{font-family:var(--display);display:block}
+.tips{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+</style>
+<section class="view" id="v-lessons">
+  <h2>Соты знаний</h2>
+  <p>Семь ячеек, семь приёмов защиты. Нажмите на ячейку. Прочитанные наполняются мёдом.</p>
+  <div class="comb" id="comb"></div>
+  <article class="card" id="lesson" aria-live="polite"></article>
+</section>
+
+<!-- ИГРА -->
+<style>
+.hud{display:flex;justify-content:space-between;align-items:center;font:700 16px var(--display)}
+.lives{display:flex;gap:4px}
+.drop{width:20px;height:24px;background:var(--honey);border:2.5px solid var(--ink);border-radius:50% 50% 50% 50%/65% 65% 40% 40%}
+.drop.off{background:transparent;opacity:.4}
+.msg{background:#fff9;border:2.5px solid var(--ink);border-radius:16px 16px 16px 4px;padding:12px;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.verdict{border-radius:14px;border:2.5px solid var(--ink);padding:10px 12px}
+.verdict.ok{background:var(--sage)}.verdict.no{background:var(--rose)}
+.verdict b{font-family:var(--display);display:block}
+</style>
+<section class="view" id="v-guard">
+  <h2>Страж улья</h2>
+  <p>Вы стоите у летка, входа в улей. К вам подлетают гости. Своих впускайте, воровок гоните. Три ошибки, и мёд унесут.</p>
+  <div class="card" id="game"></div>
+</section>
+
+<!-- ПАРОЛЬ -->
+<style>
+#pw{width:100%;font:600 18px var(--body);color:var(--ink);background:#fff9;border:2.5px solid var(--ink);border-radius:14px;padding:12px}
+.cells{display:flex;gap:6px}
+.cell{flex:1;height:34px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--ink);display:grid;place-items:center}
+.cell i{width:calc(100% - 6px);height:28px;clip-path:inherit;background:var(--card);transition:background .3s}
+.cell.on i{background:var(--honey)}
+.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.checks li{display:flex;gap:8px;align-items:center}
+.checks li::before{content:"";flex:none;width:18px;height:18px;border:2.5px solid var(--ink);border-radius:6px;background:var(--card)}
+.checks li.ok::before{background:var(--sage)}
+</style>
+<section class="view" id="v-combs">
+  <h2>Крепкие ли соты</h2>
+  <p>Пароль похож на восковую стенку: чем она толще, тем дольше её грызть. Проверьте, сколько продержится ваша.</p>
+  <div class="card">
+    <label for="pw"><b style="font-family:var(--display)">Придуманный пароль</b></label>
+    <input id="pw" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="например, Три-кота-пьют-чай-в-7">
+    <p class="muted">Проверка идёт прямо на этом телефоне, текст никуда не отправляется. Настоящий пароль всё равно не вводите, придумайте похожий.</p>
+    <div class="cells" id="cells" aria-hidden="true"><span class="cell"><i></i></span><span class="cell"><i></i></span><span class="cell"><i></i></span><span class="cell"><i></i></span><span class="cell"><i></i></span></div>
+    <h3 id="pwLevel">Соты пустые</h3>
+    <p id="pwTime" class="muted">Начните вводить, и ячейки наполнятся.</p>
+    <ul class="checks" id="checks">
+      <li data-c="len">12 знаков или больше</li>
+      <li data-c="mix">есть и строчные, и заглавные буквы</li>
+      <li data-c="num">есть цифры</li>
+      <li data-c="sym">есть знаки вроде - ! ?</li>
+      <li data-c="rare">не из списка самых частых паролей</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Как делают пчёлы</h3>
+    <ul class="tips">
+      <li>Длина важнее хитрости. Фраза из четырёх-пяти случайных слов надёжнее короткого набора значков.</li>
+      <li>У каждой ячейки своя крышечка: для каждого сайта отдельный пароль.</li>
+      <li>Запоминать всё не нужно, для этого есть менеджер паролей.</li>
+      <li>Включите второй фактор: даже украденный пароль без кода не откроет дверь.</li>
+    </ul>
+    <p class="muted">Время взлома здесь приблизительное: это полный перебор со скоростью 10 миллиардов попыток в секунду.</p>
+  </div>
+</section>
+
+<!-- ТЕСТ -->
+<style>
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{text-align:left;font:600 16px var(--body);color:var(--ink);background:#fff9;border:2.5px solid var(--ink);border-radius:14px;padding:11px 12px;cursor:pointer;min-height:48px}
+.opt.right{background:var(--sage)}.opt.wrong{background:var(--rose)}
+.opt:disabled{cursor:default;opacity:1}
+.big{font:700 44px var(--display);line-height:1}
+</style>
+<section class="view" id="v-quiz">
+  <h2>Экзамен на стража</h2>
+  <p>Восемь вопросов по всем урокам. За каждый верный ответ в улей падает капля мёда.</p>
+  <div class="card" id="quiz"></div>
+</section>
+
+<!-- НАВИГАЦИЯ -->
+<style>
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));pointer-events:none}
+nav div{pointer-events:auto;display:flex;gap:4px;width:100%;max-width:416px;background:var(--card);border:2.5px solid var(--ink);border-radius:22px;box-shadow:0 4px 0 var(--ink);padding:6px}
+nav button{flex:1;min-width:0;border:0;background:none;border-radius:15px;padding:6px 2px;font:700 12px var(--display);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav svg{width:24px;height:24px;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+nav button.on{background:var(--honey)}
+</style>
+<nav aria-label="Разделы">
+  <div>
+    <button data-go="hive" class="on"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/></svg>Улей</button>
+    <button data-go="lessons"><svg viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg>Уроки</button>
+    <button data-go="guard"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg>Страж</button>
+    <button data-go="combs"><svg viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M11 11l8-8M16 6l3 3"/></svg>Пароль</button>
+    <button data-go="quiz"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/></svg>Тест</button>
+  </div>
+</nav>
+
+<script>
+/* ---------- данные ---------- */
+const ICON = {
+  shield:'<path d="M17 4l10 4v8c0 7-4 11-10 14C11 27 7 23 7 16V8z"/>',
+  mask:'<path d="M5 11c8-4 16-4 24 0-1 9-5 13-9 13-2 0-2-2-3-2s-1 2-3 2c-4 0-8-4-9-13z"/><circle cx="12" cy="15" r="2"/><circle cx="22" cy="15" r="2"/>',
+  drop:'<path d="M17 4c6 8 9 12 9 17a9 9 0 0 1-18 0c0-5 3-9 9-17z"/>',
+  dance:'<path d="M6 17c0-8 11-8 11 0s11 8 11 0-11-8-11 0-11 8-11 0z"/>',
+  jar:'<path d="M10 6h14v4H10zM9 10h16v16a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3z"/><path d="M9 18h16"/>',
+  flame:'<path d="M17 4c1 6 8 8 8 16a8 8 0 0 1-16 0c0-4 2-6 4-8 0 3 1 4 2 4 1-4 0-8 2-12z"/>',
+  roles:'<circle cx="17" cy="9" r="4"/><circle cx="8" cy="22" r="4"/><circle cx="26" cy="22" r="4"/><path d="M14 12l-4 6M20 12l4 6M12 22h10"/>'
+};
+const LESSONS = [
+ {k:'Стражи', icon:'shield', term:'Аутентификация', title:'Стражи у летка',
+  bee:'У входа в улей дежурят пчёлы-стражи. Каждую прилетевшую они обнюхивают: у семьи свой запах, и чужачку по нему узнают сразу.',
+  man:'Аутентификация проверяет, что вы это вы. Пароль работает как запах семьи, а код из приложения или СМС как вторая проверка.',
+  tips:['Включите двухфакторный вход в почте, мессенджерах и банке.','Не сообщайте коды из СМС никому, даже «сотруднику банка».','Ставьте блокировку экрана на телефон.']},
+ {k:'Воровки', icon:'mask', term:'Фишинг', title:'Пчёлы-воровки',
+  bee:'Пчёлы из чужих семей пытаются проскользнуть в улей за готовым мёдом. Их выдаёт нервный полёт зигзагом перед входом.',
+  man:'Фишинг устроен так же: мошенник притворяется банком, начальником или другом, чтобы вы сами отдали пароль или деньги. Его выдают спешка и странный адрес.',
+  tips:['Читайте адрес отправителя и ссылки до последней буквы.','Если вас торопят и пугают, остановитесь и проверьте по другому каналу.','Адрес банка или магазина набирайте сами, не переходите из письма.']},
+ {k:'Прополис', icon:'drop', term:'Обновления и антивирус', title:'Прополис в щелях',
+  bee:'Пчёлы собирают смолу с почек и делают прополис. Им замазывают щели и покрывают стенки: он подавляет микробов и грибки.',
+  man:'Обновления программ заделывают такие же щели, их называют уязвимостями. Антивирус ловит заразу, которая всё-таки пролезла.',
+  tips:['Не откладывайте обновления телефона и программ.','Ставьте приложения только из официальных магазинов.','Не отключайте встроенную защиту системы.']},
+ {k:'Танец', icon:'dance', term:'Шифрование', title:'Танец разведчицы',
+  bee:'Найдя цветы, разведчица танцует «восьмёрку». Угол танца показывает направление относительно солнца, длительность показывает расстояние. Понять это могут только пчёлы.',
+  man:'Шифрование превращает сообщение в код, который прочтёт только тот, у кого есть ключ. Замочек и https в адресе сайта означают, что канал зашифрован.',
+  tips:['Вводите пароли и данные карты только на сайтах с https.','В открытом Wi-Fi не заходите в банк и почту.','Выбирайте мессенджеры со сквозным шифрованием.']},
+ {k:'Запасы', icon:'jar', term:'Резервные копии', title:'Мёд на зиму',
+  bee:'Всё лето семья запасает мёд в запечатанных ячейках. Зимой цветов нет, и улей живёт только на этих запасах.',
+  man:'Резервная копия играет роль запаса на случай поломки, кражи или вируса-шифровальщика. Без неё потерянные файлы не вернуть.',
+  tips:['Правило 3-2-1: три копии, два разных носителя, одна в другом месте.','Включите автоматическое копирование фото и документов.','Иногда проверяйте, что из копии правда можно восстановиться.']},
+ {k:'Жаркий шар', icon:'flame', term:'Реагирование на инцидент', title:'Жаркий шар',
+  bee:'Японские пчёлы не могут прокусить шершня. Они облепляют разведчика шаром и дрожат мышцами, пока внутри не станет около 46 °C. Шершень такого не выдерживает, пчёлы выдерживают.',
+  man:'Когда взлом уже случился, спасает заранее известный порядок действий. Каждый знает свою роль, и семья действует быстро и вместе.',
+  tips:['Заподозрили вирус: отключите устройство от сети.','Смените пароли с другого, чистого устройства.','Сразу сообщите в банк или ответственному на работе, не скрывайте.']},
+ {k:'Роли', icon:'roles', term:'Минимальные привилегии', title:'У каждой своя работа',
+  bee:'Молодая пчела чистит ячейки, потом кормит личинок, строит соты, охраняет вход и только в конце летает за нектаром. Каждая занята своим участком.',
+  man:'Принцип минимальных привилегий: человек и программа получают ровно тот доступ, который нужен для их работы. Взлом одной учётной записи тогда не открывает всё.',
+  tips:['Не работайте под учётной записью администратора каждый день.','Проверяйте, какие разрешения просит приложение. Фонарику контакты не нужны.','Уходит сотрудник: его доступы закрывают в тот же день.']}
+];
+const VISITORS = [
+ {from:'СМС с незнакомого номера', text:'Ваша карта заблокирована! Срочно подтвердите данные: bank-secure-login.example', ok:false, why:'Спешка, угроза и ссылка на посторонний сайт. Банк так не пишет. Позвоните по номеру с обратной стороны карты.'},
+ {from:'Письмо от коллеги', text:'Привет! Отчёт за ноябрь, который ты просил утром, во вложении. Адрес отправителя тот же, что всегда.', ok:true, why:'Вы сами ждали это письмо, адрес знакомый, ничего не требуют. Это своя пчела.'},
+ {from:'Звонок', text:'Служба безопасности банка. С вашего счёта идёт списание. Назовите код из СМС, чтобы его отменить.', ok:false, why:'Код из СМС не называют никому. Настоящий сотрудник его никогда не спросит. Кладите трубку.'},
+ {from:'Официальный магазин приложений', text:'Для приложения вашего банка доступно обновление. Обновить?', ok:true, why:'Обновления из официального магазина закрывают уязвимости. Это прополис для телефона.'},
+ {from:'Сообщение от друга в мессенджере', text:'Привет, проголосуй за мою племянницу в конкурсе, очень надо! Вот ссылка, там войти через твой аккаунт.', ok:false, why:'Аккаунт друга, скорее всего, взломали. По ссылке украдут и ваш. Позвоните другу голосом и спросите.'},
+ {from:'Сайт магазина', text:'Вы сами набрали адрес магазина, в строке https и замочек, название написано без ошибок. Сайт просит войти.', ok:true, why:'Адрес набран вручную и совпадает, соединение зашифровано. Входить можно.'},
+ {from:'Находка у офиса', text:'На парковке лежит флешка с надписью «Зарплаты 2026». Вставить и посмотреть, чья она?', ok:false, why:'Подброшенная флешка известна как старый приём. На ней может быть вредоносная программа. Отдайте её в ИТ-отдел.'},
+ {from:'Уведомление от почты', text:'Новый вход в аккаунт с телефона, который вы купили и настроили пять минут назад. Это были вы?', ok:true, why:'Время и устройство совпадают с вашими действиями. Подтвердить можно. Если бы входа не было, нужно было бы срочно менять пароль.'},
+ {from:'Письмо «Поздравляем!»', text:'Вы выиграли смартфон! Чтобы получить приз, оплатите доставку и введите данные карты.', ok:false, why:'В лотерее, где вы не участвовали, выиграть нельзя. Просьба заплатить за приз выдаёт мошенника.'},
+ {from:'Wi-Fi в кафе', text:'Сеть «Free_WiFi_Guest». Для подключения введите логин и пароль от вашей почты.', ok:false, why:'Сети незачем знать пароль от почты. Это ловушка для сбора учётных записей.'},
+ {from:'Настройки телефона', text:'Доступно обновление системы с исправлениями безопасности. Установить сегодня ночью?', ok:true, why:'Системное обновление из настроек самого телефона полезно. Чем раньше, тем меньше щелей.'},
+ {from:'Письмо от незнакомца', text:'Смотри, как ты получился на корпоративе! Вложение: фото.jpg.exe', ok:false, why:'Двойное расширение .jpg.exe означает программу, а не картинку. Такое вложение не открывают.'}
+];
+const QUIZ = [
+ {q:'Что такое двухфакторная аутентификация?', a:['Два разных пароля подряд','Пароль и второе подтверждение, например код из приложения','Вход с двух устройств одновременно','Пароль, который меняют дважды в год'], r:1, why:'Второй фактор должен быть другого рода: то, что у вас есть (телефон) или чем вы являетесь (отпечаток).'},
+ {q:'Звонит «сотрудник банка» и просит назвать код из СМС. Что делать?', a:['Назвать, ведь он знает моё имя','Назвать только первые цифры','Положить трубку и самому позвонить в банк по номеру с карты','Попросить перезвонить позже'], r:2, why:'Код из СМС заменяет вашу подпись. Его не сообщают никому.'},
+ {q:'Какой пароль продержится дольше всех?', a:['Qwerty123','Password1!','12345678','Три-рыжих-кота-пьют-чай-в-7'], r:3, why:'Длинная фраза из нескольких слов даёт больше вариантов перебора, чем короткий набор значков.'},
+ {q:'Что означает правило 3-2-1 для резервных копий?', a:['3 копии, 2 разных носителя, 1 в другом месте','3 пароля, 2 почты, 1 телефон','Копировать 3 раза в день','3 диска, 2 компьютера, 1 флешка'], r:0, why:'Если сгорит дом или украдут ноутбук, копия в другом месте уцелеет.'},
+ {q:'Какие три свойства информации защищает безопасность?', a:['Скорость, объём, цена','Конфиденциальность, целостность, доступность','Логин, пароль, код','Шифрование, антивирус, копии'], r:1, why:'Это триада, три закона улья: только свои, без искажений, всегда под рукой.'},
+ {q:'Зачем ставить обновления программ?', a:['Чтобы менялся дизайн','Чтобы телефон работал медленнее','Они закрывают найденные уязвимости','Так требует закон'], r:2, why:'О найденной уязвимости узнают и злоумышленники. Обновление заделывает щель раньше, чем в неё пролезут.'},
+ {q:'Что такое принцип минимальных привилегий?', a:['Каждому дают только тот доступ, что нужен для работы','У начальника меньше прав, чем у остальных','Пароль должен быть как можно короче','Все пользуются одной учётной записью'], r:0, why:'Так взлом одной учётной записи не открывает всё сразу.'},
+ {q:'Компьютер ведёт себя странно, вы подозреваете вирус. Первое действие?', a:['Продолжать работать, само пройдёт','Отключить его от сети и сообщить ответственному','Переслать файлы коллегам для проверки','Удалить антивирус, вдруг мешает он'], r:1, why:'Отключение от сети не даёт заразе распространяться и уносить данные. Дальше действуют по плану.'}
+];
+const COMMON = ['123456','12345678','123456789','1234567890','qwerty','qwerty123','password','password1','111111','000000','abc123','iloveyou','admin','йцукен','пароль','привет','qwertyuiop','1q2w3e4r','zxcvbnm','letmein'];
+
+/* ---------- состояние ---------- */
+let S = {tab:'hive', lesson:0, read:[], gameBest:0, quizBest:0, game:null, quiz:null};
+const KEY = 'hive-guard-v1';
+function loadSaved(){ try{ const d = JSON.parse(localStorage.getItem(KEY)||'{}'); if(Array.isArray(d.read)) S.read = d.read; S.gameBest = d.gameBest|0; S.quizBest = d.quizBest|0; }catch(e){} }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify({read:S.read, gameBest:S.gameBest, quizBest:S.quizBest})); }catch(e){} }
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function shuffle(n){ const a = [...Array(n).keys()]; for(let i=n-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; }
+
+/* ---------- вкладки ---------- */
+const TABS = ['hive','lessons','guard','combs','quiz'];
+function go(tab, setHash){
+  if(!TABS.includes(tab)) tab = 'hive';
+  S.tab = tab;
+  TABS.forEach(t => $('v-'+t).classList.toggle('on', t===tab));
+  document.querySelectorAll('nav button').forEach(b => { const on = b.dataset.go===tab; b.classList.toggle('on', on); if(on) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
+  if(setHash){ try{ history.replaceState(null,'','#'+tab); }catch(e){ location.hash = tab; } window.scrollTo(0,0); }
+  if(tab==='lessons') markRead();
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if(b) go(b.dataset.go, true); });
+addEventListener('hashchange', () => go(location.hash.slice(1), false));
+
+/* ---------- главная ---------- */
+function progress(){
+  const p = Math.min(100, S.read.length*6 + Math.round(S.gameBest/VISITORS.length*30) + Math.round(S.quizBest/QUIZ.length*28));
+  $('pct').textContent = p; $('bar').style.width = p+'%';
+  $('pctHint').textContent = p>=100 ? 'Улей полон. Вы настоящий страж!' :
+    'Уроки: '+S.read.length+' из '+LESSONS.length+'. Лучший счёт стража: '+S.gameBest+' из '+VISITORS.length+'. Тест: '+S.quizBest+' из '+QUIZ.length+'.';
+}
+
+/* ---------- уроки ---------- */
+function markRead(){ if(!S.read.includes(S.lesson)){ S.read.push(S.lesson); save(); } drawComb(); progress(); }
+function drawComb(){
+  const rows = [[0,1],[2,3,4],[5,6]];
+  $('comb').innerHTML = rows.map(r => '<div class="row">'+r.map(i => {
+    const L = LESSONS[i], cls = i===S.lesson ? 'cur' : (S.read.includes(i) ? 'read' : '');
+    return '<button class="hex '+cls+'" data-l="'+i+'" aria-label="Урок '+(i+1)+': '+esc(L.title)+'"><span><svg viewBox="0 0 34 34" fill="none" stroke="#3a2d3b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">'+ICON[L.icon]+'</svg>'+esc(L.k)+'</span></button>';
+  }).join('')+'</div>').join('');
+}
+function drawLesson(){
+  const L = LESSONS[S.lesson], last = S.lesson===LESSONS.length-1;
+  $('lesson').innerHTML = '<span class="tag">Урок '+(S.lesson+1)+' из '+LESSONS.length+' · '+esc(L.term)+'</span><h3>'+esc(L.title)+'</h3>'+
+    '<div class="pair"><b>В улье</b>'+esc(L.bee)+'</div><div class="pair"><b>У людей</b>'+esc(L.man)+'</div>'+
+    '<b style="font-family:var(--display)">Что сделать сегодня</b><ul class="tips">'+L.tips.map(t => '<li>'+esc(t)+'</li>').join('')+'</ul>'+
+    (last ? '<button class="btn" data-go="guard">Заступить на пост стража</button>' : '<button class="btn" id="nextL">Следующая ячейка</button>');
+}
+function openLesson(i){ S.lesson = i; drawLesson(); markRead(); }
+$('comb').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if(b) openLesson(+b.dataset.l); });
+$('lesson').addEventListener('click', e => { if(e.target.id==='nextL'){ openLesson(S.lesson+1); $('lesson').scrollIntoView({block:'start', behavior:'smooth'}); } });
+
+/* ---------- игра ---------- */
+function newGame(){ S.game = {order:shuffle(VISITORS.length), i:0, lives:3, score:0, ans:null}; drawGame(); }
+function drawGame(){
+  const G = S.game, total = VISITORS.length, over = G.lives<=0 || G.i>=total;
+  const hud = '<div class="hud"><span>Гость '+Math.min(G.i+1,total)+' из '+total+'</span><span>Счёт: '+G.score+'</span><span class="lives" aria-label="Осталось жизней: '+G.lives+'">'+[0,1,2].map(n => '<i class="drop'+(n<G.lives?'':' off')+'"></i>').join('')+'</span></div>';
+  if(over){
+    const win = G.lives>0;
+    $('game').innerHTML = hud+'<h3>'+(win ? 'Смена окончена, улей цел' : 'Воровки прорвались')+'</h3><p>Верных решений: '+G.score+' из '+total+'. '+(win ? 'Мёд на месте.' : 'Перечитайте урок про воровок и попробуйте ещё раз.')+'</p><p class="muted">Лучший результат: '+S.gameBest+' из '+total+'</p><button class="btn" id="again">Заступить снова</button>';
+    return;
+  }
+  const V = VISITORS[G.order[G.i]];
+  let html = hud+'<span class="tag">'+esc(V.from)+'</span><div class="msg">'+esc(V.text)+'</div>';
+  if(G.ans===null) html += '<div class="two"><button class="btn sage" data-a="1">Впустить</button><button class="btn rose" data-a="0">Прогнать</button></div>';
+  else html += '<div class="verdict '+(G.ans?'ok':'no')+'"><b>'+(G.ans?'Верно!':'Ошибка.')+' '+(V.ok?'Это была своя пчела.':'Это была воровка.')+'</b>'+esc(V.why)+'</div><button class="btn" id="nextV">Следующий гость</button>';
+  $('game').innerHTML = html;
+}
+$('game').addEventListener('click', e => {
+  const G = S.game, t = e.target;
+  if(t.dataset.a!==undefined && G.ans===null){
+    const V = VISITORS[G.order[G.i]]; G.ans = (t.dataset.a==='1')===V.ok;
+    if(G.ans) G.score++; else G.lives--;
+    if(G.score>S.gameBest){ S.gameBest = G.score; save(); progress(); }
+    drawGame();
+  } else if(t.id==='nextV'){ G.i++; G.ans = null; drawGame(); }
+  else if(t.id==='again') newGame();
+});
+
+/* ---------- пароль ---------- */
+function timeWord(sec){
+  const Y = 31557600;
+  if(sec<1) return 'меньше секунды'; if(sec<60) return 'несколько секунд'; if(sec<3600) return 'несколько минут';
+  if(sec<86400) return 'несколько часов'; if(sec<2592000) return 'несколько дней'; if(sec<Y) return 'несколько месяцев';
+  if(sec<10*Y) return 'несколько лет'; if(sec<100*Y) return 'десятки лет'; if(sec<1000*Y) return 'сотни лет';
+  if(sec<1e6*Y) return 'тысячи лет'; if(sec<1e9*Y) return 'миллионы лет'; return 'миллиарды лет';
+}
+function checkPw(){
+  const p = $('pw').value, low = p.toLowerCase();
+  const has = {lo:/[a-zа-яё]/.test(p), up:/[A-ZА-ЯЁ]/.test(p), num:/\d/.test(p), sym:/[^A-Za-zА-Яа-яЁё\d]/.test(p)};
+  const weak = COMMON.includes(low) || /^(.)\1*$/.test(p);
+  const ok = {len:p.length>=12, mix:has.lo&&has.up, num:has.num, sym:has.sym, rare:p.length>0&&!weak};
+  document.querySelectorAll('#checks li').forEach(li => li.classList.toggle('ok', !!ok[li.dataset.c]));
+  let pool = 0;
+  if(/[a-z]/.test(p)) pool += 26; if(/[A-Z]/.test(p)) pool += 26; if(/[а-яё]/.test(p)) pool += 33; if(/[А-ЯЁ]/.test(p)) pool += 33;
+  if(has.num) pool += 10; if(has.sym) pool += 33;
+  const bits = p.length ? p.length*Math.log2(pool||1) : 0;
+  let lvl = !p.length ? 0 : weak ? 1 : bits<28 ? 1 : bits<40 ? 2 : bits<60 ? 3 : bits<80 ? 4 : 5;
+  document.querySelectorAll('#cells .cell').forEach((c,i) => c.classList.toggle('on', i<lvl));
+  $('pwLevel').textContent = ['Соты пустые','Стенка из бумаги','Тонкий воск','Обычные соты','Крепкие соты','Соты из стали'][lvl];
+  $('pwTime').textContent = !p.length ? 'Начните вводить, и ячейки наполнятся.' :
+    weak ? 'Такой пароль есть в списках самых частых. Его подберут мгновенно.' :
+    'На перебор уйдёт примерно: '+timeWord(Math.pow(2,bits)/2/1e10)+'.';
+}
+$('pw').addEventListener('input', checkPw);
+
+/* ---------- тест ---------- */
+function newQuiz(){ S.quiz = {i:0, score:0, pick:null}; drawQuiz(); }
+function drawQuiz(){
+  const Q = S.quiz, total = QUIZ.length;
+  if(Q.i>=total){
+    const rank = Q.score>=7 ? 'Страж улья' : Q.score>=4 ? 'Пчела-сборщица' : 'Юная пчёлка';
+    const note = Q.score>=7 ? 'Вам можно доверить леток.' : Q.score>=4 ? 'Хороший взяток. Перечитайте пару ячеек и возвращайтесь.' : 'Всё впереди. Начните с уроков, они короткие.';
+    $('quiz').innerHTML = '<span class="tag">Результат</span><p class="big">'+Q.score+' из '+total+'</p><h3>'+rank+'</h3><p>'+note+'</p><div class="two"><button class="btn" id="reQ">Пройти ещё раз</button><button class="btn plain" data-go="lessons">К урокам</button></div>';
+    return;
+  }
+  const q = QUIZ[Q.i], done = Q.pick!==null;
+  $('quiz').innerHTML = '<span class="tag">Вопрос '+(Q.i+1)+' из '+total+'</span><h3>'+esc(q.q)+'</h3><div class="opts">'+
+    q.a.map((a,n) => '<button class="opt'+(done&&n===q.r?' right':'')+(done&&n===Q.pick&&n!==q.r?' wrong':'')+'" data-o="'+n+'"'+(done?' disabled':'')+'>'+esc(a)+'</button>').join('')+'</div>'+
+    (done ? '<div class="verdict '+(Q.pick===q.r?'ok':'no')+'"><b>'+(Q.pick===q.r?'Верно!':'Не совсем.')+'</b>'+esc(q.why)+'</div><button class="btn" id="nextQ">'+(Q.i===total-1?'Узнать результат':'Дальше')+'</button>' : '');
+}
+$('quiz').addEventListener('click', e => {
+  const Q = S.quiz, t = e.target;
+  if(t.dataset.o!==undefined && Q.pick===null){
+    Q.pick = +t.dataset.o; if(Q.pick===QUIZ[Q.i].r) Q.score++;
+    drawQuiz();
+  } else if(t.id==='nextQ'){
+    Q.i++; Q.pick = null;
+    if(Q.i>=QUIZ.length && Q.score>S.quizBest){ S.quizBest = Q.score; save(); progress(); }
+    drawQuiz();
+  } else if(t.id==='reQ') newQuiz();
+});
+
+/* ---------- запуск ---------- */
+function start(d){
+  loadSaved();
+  if(d && d.tab){ S = Object.assign(S, d); }
+  if(!S.game || !Array.isArray(S.game.order) || S.game.order.length!==VISITORS.length) S.game = {order:shuffle(VISITORS.length), i:0, lives:3, score:0, ans:null};
+  if(!S.quiz) S.quiz = {i:0, score:0, pick:null};
+  if(!(S.lesson>=0 && S.lesson<LESSONS.length)) S.lesson = 0;
+  drawComb(); drawLesson(); drawGame(); drawQuiz(); checkPw(); progress();
+  const h = location.hash.slice(1);
+  go(TABS.includes(h) ? h : S.tab, false);
+  try{ window.claude?.hot?.snapshot(() => S); }catch(e){}
+}
+if(window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data ?? {});
+</script>
+</body>
+</html>
